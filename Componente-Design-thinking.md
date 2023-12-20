@@ -1,4 +1,3 @@
-Welcome to the DemoDayDB wiki!
 
  ## [Entregable Design Thinking](https://docs.google.com/document/d/1OzGwvZb8yEVTXSIFTMMzLX-TNnDnP3Im1JD1oKli6Os/edit?usp=sharing)
 Respuesta a las preguntas del componente.
