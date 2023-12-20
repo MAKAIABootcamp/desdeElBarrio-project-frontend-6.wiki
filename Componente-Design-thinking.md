@@ -12,4 +12,4 @@ Product Market Fit se utiliza para evaluar el rendimiento de un producto. Se bas
 
 ## [Prototipo de alta fidelidad](https://www.figma.com/file/T4EC5TVqhCsq1n48TGs4DC/Untitled?type=design&node-id=186%3A163&mode=design&t=EEqevyIdZrhWe0sg-1)
 Primer prototipo para la página web de la corporación Desde el Barrio. 
-
+(https://www.figma.com/file/T4EC5TVqhCsq1n48TGs4DC/Untitled?type=design&node-id=186%3A163&mode=design&t=EEqevyIdZrhWe0sg-1)
