@@ -11,3 +11,4 @@ Los 5 Por que’s es una técnica sistemática de preguntas utilizada durante la
 Product Market Fit se utiliza para evaluar el rendimiento de un producto. Se basa en los creadores de ganancias, necesidades, aliviadores y dolores que permite que un proyecto se desarrolle y así construir un producto adecuado a las necesidades de un usuario determinado.
 
 
+
